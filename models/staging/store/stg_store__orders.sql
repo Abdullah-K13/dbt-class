@@ -9,4 +9,3 @@ select
     order_status,
     shipping_fee
 from {{ source('store', 'orders') }}
-where payment_method = 'CASH'
